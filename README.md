@@ -1,38 +1,23 @@
-# بسم الله الرحمن الرحيم
+# Nine Men's Morris Game Engine ♟️
 
-# Nine Mens's Morris Game Engine
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Conda](https://img.shields.io/badge/Conda-Environment-green)
+![Poetry](https://img.shields.io/badge/Poetry-Dependency_Manager-lightgrey)
 
-Game engine with minimal UI for the Nine Men's Morris Game
+A complete game engine featuring a minimal user interface designed for the classic strategy board game, Nine Men's Morris.
 
-# Getting started:
+## 🧠 Project Overview
 
-## Installation:
+This repository houses the core logic and interface for Nine Men's Morris. It features modular architecture and environment management via Anaconda and Poetry, making it highly reproducible for other developers.
 
-1. Clone the repo into one of your local folders `git clone https://github.com/ksbupm/nine-mens-morris`
-1. Download and install [`Anaconda`](https://www.anaconda.com/download/success)
-1. Once installed, open `Anaconda Command Prompt` from the **start menu**.
-1. Navigate to the cloned repo !
-1. Create a new environment using `conda create -n ai381 python=3.11`
-1. Activate the new evironment using `conda activate ai381`
-1. Install `poetry` using `pip install poetry`
-1. Install the game `poetry install`
-1. YOU'RE READY TO GO !!!
+## 🚀 Features
+* **Minimal UI:** A lightweight, terminal-accessible user interface for rendering the board and gameplay states.
+* **Versatile Game Modes:** Includes specialized configurations, such as a dedicated Human vs. Human mode.
+* **Robust Environment:** Managed dependencies using Python 3.11, Conda, and Poetry to ensure a strict and clean development workspace.
 
+## 🛠️ Installation & Setup
 
-
-## Run the UI:
-
-1. Activate the environment using `conda activate ai381`
-
-2. Run in the terminal:
-
-```python
-python -m nmm.ui.game
-```
-
-3. Try out the human vs human mode using:
-
-```python
-python -m nmm.ui.game AIHu
-```
-
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/SanaElsalahy/Nine-Mens-Morris-Engine.git](https://github.com/SanaElsalahy/Nine-Mens-Morris-Engine.git)
+   cd Nine-Mens-Morris-Engine
